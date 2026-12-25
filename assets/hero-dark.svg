@@ -1,0 +1,76 @@
+<svg viewBox="0 0 880 248" width="880" height="248" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="wutonglight profile banner">
+  <defs>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161b22" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <radialGradient id="hero-glow" cx="84%" cy="24%" r="54%">
+      <stop offset="0%" stop-color="#e0b36a" stop-opacity="0.26" />
+      <stop offset="52%" stop-color="#e0b36a" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#e0b36a" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="hero-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#8b949e" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+    <clipPath id="hero-clip">
+      <rect x="0.5" y="0.5" width="879" height="247" rx="12" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <rect width="880" height="248" fill="url(#hero-bg)" />
+    <rect width="880" height="248" fill="url(#hero-grid)" />
+    <rect width="880" height="248" fill="url(#hero-glow)" />
+
+    <!-- Diagonal light rays -->
+    <polygon points="602,0 704,0 572,248 470,248" fill="#e0b36a" opacity="0.07" />
+    <polygon points="732,0 798,0 666,248 600,248" fill="#e0b36a" opacity="0.04" />
+
+    <!-- Subtle top accent bar -->
+    <rect x="52" y="0" width="64" height="2.5" fill="#e0b36a" opacity="0.9" />
+
+    <!-- Geometric minimalist botanical / light emblem -->
+    <g transform="translate(744, 122)" fill="none" stroke="#e0b36a">
+      <circle r="62" stroke-width="1" opacity="0.18" />
+      <circle r="48" stroke-width="1.2" opacity="0.34" />
+      <circle r="33" stroke-width="1.2" opacity="0.48" stroke-dasharray="3 4" />
+      <path d="M0,-26 C16,-14 21,5 0,27 C-21,5 -16,-14 0,-26 Z" fill="#e0b36a" fill-opacity="0.14" stroke-width="1.6" opacity="0.92" />
+      <line x1="0" y1="-26" x2="0" y2="30" stroke-width="1.5" opacity="0.9" />
+      <line x1="0" y1="-6" x2="10" y2="-13" stroke-width="1.3" opacity="0.82" />
+      <line x1="0" y1="6" x2="-10" y2="-1" stroke-width="1.3" opacity="0.82" />
+      <circle cx="0" cy="-62" r="2.5" fill="#e0b36a" stroke="none" opacity="0.55" />
+      <circle cx="48" cy="0" r="2" fill="#e0b36a" stroke="none" opacity="0.55" />
+    </g>
+
+    <!-- Corner registration marks -->
+    <g stroke="#6e7681" stroke-width="1" opacity="0.45">
+      <path d="M22,30 L22,22 L30,22" fill="none" />
+      <path d="M858,218 L858,226 L850,226" fill="none" />
+    </g>
+
+    <!-- Eyebrow -->
+    <line x1="52" y1="54" x2="78" y2="54" stroke="#e0b36a" stroke-width="2" />
+    <text x="88" y="58.5" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace' font-size="12" letter-spacing="2.4" fill="#e0b36a">PROFILE / 2026</text>
+
+    <!-- Main Title -->
+    <text x="52" y="118" font-family='Georgia, "Times New Roman", "Noto Serif CJK SC", "Songti SC", serif' font-size="54" font-weight="600" letter-spacing="-0.8" fill="#e6edf3">wutonglight</text>
+
+    <!-- Subtitle -->
+    <text x="52" y="150" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif' font-size="16" fill="#8b949e">在校大学生  ·  记录学习与实践</text>
+
+    <!-- Status Pills -->
+    <rect x="52" y="168" width="100" height="28" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <circle cx="64.5" cy="182.0" r="3.2" fill="#3fb950" />
+  <text x="75" y="186.3" text-anchor="start" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif' font-size="12.5" font-weight="500" fill="#e6edf3">在校学习中</text>
+    <rect x="162" y="168" width="80" height="28" rx="7" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <text x="202.0" y="186.3" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif' font-size="12.5" font-weight="500" fill="#e6edf3">持续积累</text>
+    <rect x="252" y="168" width="80" height="28" rx="7" fill="#e0b36a" fill-opacity="0.14" stroke="#e0b36a" stroke-opacity="0.32" stroke-width="1" />
+  <text x="292.0" y="186.3" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif' font-size="12.5" font-weight="500" fill="#e0b36a">欢迎交流</text>
+
+    <!-- Bottom caption -->
+    <text x="52" y="222" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace' font-size="11.5" letter-spacing="1.8" fill="#6e7681">STEP BY STEP  ·  LEARNING IN PUBLIC</text>
+    <text x="828" y="222" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace' font-size="11.5" letter-spacing="1.2" fill="#6e7681">@wutonglight</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="247" rx="12" fill="none" stroke="#30363d" stroke-width="1" />
+</svg>

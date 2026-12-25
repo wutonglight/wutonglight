@@ -1,0 +1,16 @@
+<svg viewBox="0 0 880 86" width="880" height="86" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="wutonglight footer">
+  <defs>
+    <linearGradient id="f-line-l" gradientUnits="userSpaceOnUse" x1="24" y1="32" x2="352" y2="32">
+      <stop offset="0%" stop-color="#d0d7de" stop-opacity="0" />
+      <stop offset="100%" stop-color="#d0d7de" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="f-line-r" gradientUnits="userSpaceOnUse" x1="528" y1="32" x2="856" y2="32">
+      <stop offset="0%" stop-color="#d0d7de" stop-opacity="1" />
+      <stop offset="100%" stop-color="#d0d7de" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="24" y="31.5" width="328" height="1" fill="url(#f-line-l)" />
+  <text x="440" y="36.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace' font-size="12" letter-spacing="2" fill="#7a828c">✦  wutonglight  ✦</text>
+  <rect x="528" y="31.5" width="328" height="1" fill="url(#f-line-r)" />
+  <text x="440" y="64" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif' font-size="12.5" fill="#7a828c">感谢路过 · 有新的作品会陆续放在这里</text>
+</svg>
