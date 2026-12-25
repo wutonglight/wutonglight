@@ -19,7 +19,9 @@
   <circle cx="40.5" cy="139.0" r="3.2" fill="#7a828c" />
   <text x="51" y="143.3" text-anchor="start" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif' font-size="12.5" font-weight="500" fill="#1f2328">Command Line</text> <rect x="158" y="124" width="100" height="30" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
   <circle cx="170.5" cy="139.0" r="3.2" fill="#9a6700" />
-  <text x="181" y="143.3" text-anchor="start" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif' font-size="12.5" font-weight="500" fill="#1f2328">文档与笔记</text>
+  <text x="181" y="143.3" text-anchor="start" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif' font-size="12.5" font-weight="500" fill="#1f2328">文档与笔记</text> <rect x="268" y="124" width="86" height="30" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <circle cx="280.5" cy="139.0" r="3.2" fill="#0969da" />
+  <text x="291" y="143.3" text-anchor="start" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif' font-size="12.5" font-weight="500" fill="#1f2328">Français</text>
   </g>
 
   <!-- Right Card -->

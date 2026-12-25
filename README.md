@@ -14,7 +14,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-about-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/bento-about-light.svg" />
-    <img alt="关于我与近期专注" src="./assets/bento-about-dark.svg" width="100%" />
+    <img alt="关于我（在校大学生，会法语）与近期专注" src="./assets/bento-about-dark.svg" width="100%" />
   </picture>
 
   <br /><br />
